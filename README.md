@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/PNihalReddy/Leethub17/tree/master/0152-maximum-product-subarray) |
 | [0877-stone-game](https://github.com/PNihalReddy/Leethub17/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/PNihalReddy/Leethub17/tree/master/1025-divisor-game) |
+| [1143-longest-common-subsequence](https://github.com/PNihalReddy/Leethub17/tree/master/1143-longest-common-subsequence) |
 ## Brainteaser
 |  |
 | ------- |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/PNihalReddy/Leethub17/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/PNihalReddy/Leethub17/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/PNihalReddy/Leethub17/tree/master/1108-defanging-an-ip-address) |
+| [1143-longest-common-subsequence](https://github.com/PNihalReddy/Leethub17/tree/master/1143-longest-common-subsequence) |
 | [1446-consecutive-characters](https://github.com/PNihalReddy/Leethub17/tree/master/1446-consecutive-characters) |
 | [1528-shuffle-string](https://github.com/PNihalReddy/Leethub17/tree/master/1528-shuffle-string) |
 | [1678-goal-parser-interpretation](https://github.com/PNihalReddy/Leethub17/tree/master/1678-goal-parser-interpretation) |
@@ -492,4 +494,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/PNihalReddy/Leethub17/tree/master/0020-valid-parentheses) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/PNihalReddy/Leethub17/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
