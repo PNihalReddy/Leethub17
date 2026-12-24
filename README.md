@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/PNihalReddy/Leethub17/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3467-transform-array-by-parity](https://github.com/PNihalReddy/Leethub17/tree/master/3467-transform-array-by-parity) |
 | [3731-find-missing-elements](https://github.com/PNihalReddy/Leethub17/tree/master/3731-find-missing-elements) |
+| [3917-count-indices-with-opposite-parity](https://github.com/PNihalReddy/Leethub17/tree/master/3917-count-indices-with-opposite-parity) |
 ## Prefix Sum
 |  |
 | ------- |
