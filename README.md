@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/PNihalReddy/Leethub17/tree/master/0062-unique-paths) |
 | [0152-maximum-product-subarray](https://github.com/PNihalReddy/Leethub17/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/PNihalReddy/Leethub17/tree/master/0509-fibonacci-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/PNihalReddy/Leethub17/tree/master/0516-longest-palindromic-subsequence) |
 | [0877-stone-game](https://github.com/PNihalReddy/Leethub17/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/PNihalReddy/Leethub17/tree/master/1025-divisor-game) |
 | [1092-shortest-common-supersequence](https://github.com/PNihalReddy/Leethub17/tree/master/1092-shortest-common-supersequence) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/PNihalReddy/Leethub17/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/PNihalReddy/Leethub17/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/PNihalReddy/Leethub17/tree/master/0383-ransom-note) |
+| [0516-longest-palindromic-subsequence](https://github.com/PNihalReddy/Leethub17/tree/master/0516-longest-palindromic-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/PNihalReddy/Leethub17/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/PNihalReddy/Leethub17/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/PNihalReddy/Leethub17/tree/master/0771-jewels-and-stones) |
